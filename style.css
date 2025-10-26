@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(180deg, #ffc8ec, #ffd8f6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+#char {
+  margin-bottom: -4px;
+  margin-right: 50px;
+}
+
+#char img {
+  width: 200px;
+  height: auto;
+}
+
+.dialog-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 5px;
+  min-width: 280px;
+  animation: fadeIn 0.6s ease;
+}
+
+.question {
+  font-size: 22px;
+  color: #ff4fa8;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.button-group {
+  position: relative;
+  min-height: 80px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+  display: inline-block;
+  margin: 20px 10px;
+}
+
+#yesBtn {
+  background-color: #ff77c8;
+  color: white;
+}
+
+#yesBtn:hover {
+  background-color: #ff5ebf;
+  transform: scale(1.05);
+}
+
+#noBtn {
+  background-color: #ff5ebf;
+  color: white;
+  position: relative;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
